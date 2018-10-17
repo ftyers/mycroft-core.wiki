@@ -17,6 +17,8 @@ Ideas bout how to make it more human:
 * Give more variety ... e.g. instead of 3 possible sentence structures, come up with many
 * Make it more conversational, 
   * Take context into account ... dialogue state
+* Think about Gricean maxims:
+  * https://en.wikipedia.org/wiki/Cooperative_principle
 * Use subtitles ... perhaps OpenSubtitles 
 * Becca's peev with Siri: No "feels like" temperature.
 * Possibly interesting articles:
