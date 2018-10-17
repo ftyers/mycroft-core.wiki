@@ -18,4 +18,5 @@ Ideas bout how to make it more human:
 * Make it more conversational, 
   * Take context into account ... dialogue state
 * Use subtitles ... perhaps OpenSubtitles 
+* Becca's peev with Siri: No "feels like" temperature.
 
