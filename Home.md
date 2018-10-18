@@ -15,6 +15,7 @@ B: Not really
 Ideas bout how to make it more human:
 
 * Give more variety ... e.g. instead of 3 possible sentence structures, come up with many
+  * Maybe using a CFG ?
 * Make it more conversational, 
   * Take context into account ... dialogue state
 * Think about Gricean maxims:
@@ -23,4 +24,48 @@ Ideas bout how to make it more human:
 * Becca's peev with Siri: No "feels like" temperature.
 * Possibly interesting articles:
   * http://www.justinecassell.com/publications/AAAI.Fall00.BickCass.PDF
+
+**CFG:**
+
+Inspired by Abstract/Concrete syntax in [GF](https://www.grammaticalframework.org/doc/tutorial/gf-tutorial.html)
+
+```
+WeatherP -> "it is" Temp "outside" "and" Condition | 
+            "it is" Condition "outside" "and" Temp | 
+            LocP TimeP "it is" Condition "and" Temp | 
+            "it is" Condition LocP TimeP   | 
+          ;
+LocP -> "in" Place ; 
+
+TimeP -> "right now" | 
+         "tomorrow" 
+        ;
+
+Condition -> "overcast" ;
+
+Place -> "Bloomington" | "Barcelona" | "Moscow" | "Gotland" ;
+
+```
+
+Swedish:
+
+```
+
+WeatherP -> "det är" Temp "och" Condition | 
+            "det är" Condition "and" Temp | 
+            LocP "är det" Condition "och" Temp TimeP | 
+            "det är" Condition LocP TimeP   | 
+          ;
+LocP -> "i" Place-I | "på" Place-PÅ ; 
+
+TimeP -> "akkurat nå" | 
+         "imorgon" 
+        ;
+
+Condition -> "molnig" ;
+
+Place-I -> "Bloomington" | "Barcelona" | "Moscow" ;
+Place-PÅ ->  "Gotland" ;
+```
+
 
