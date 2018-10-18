@@ -1,5 +1,9 @@
 # Thoughts on mycroft's weather skill:
 
+Code is here:
+
+https://github.com/mycroftai/skill-weather/tree/3889e7aebe84bd3fe4da5ae51162f5ff15079c5a
+
 Differences to how humans interact:
 
 * It always returns a number of degrees for temperature... humans will just say "hot" or "nippy" or "cold"
