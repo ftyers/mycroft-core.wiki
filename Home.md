@@ -65,7 +65,8 @@ TimeP -> "akkurat nå" |
 Condition -> "molnig" ;
 
 Place-I -> "Bloomington" | "Barcelona" | "Moscow" ;
-Place-PÅ ->  "Gotland" ;
+Place-PÅ ->  "Gotland" | ";
 ```
 
+Note how that in Swedish (as in many other languages, locatives can be expressed differently depending on the place). Also in [Finnish](https://people.uta.fi/~km56049/finnish/inessive.html) (see example for Tampere).
 
