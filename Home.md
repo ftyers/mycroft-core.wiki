@@ -22,6 +22,7 @@ Ideas bout how to make it more human:
   * https://en.wikipedia.org/wiki/Cooperative_principle
 * Use subtitles ... perhaps OpenSubtitles 
 * Becca's peev with Siri: No "feels like" temperature.
+* Give option to have different styles, e.g. "conversational", "forecaster", "abbreviated".
 * Possibly interesting articles:
   * http://www.justinecassell.com/publications/AAAI.Fall00.BickCass.PDF
 
@@ -69,4 +70,8 @@ Place-PÅ ->  "Gotland" | ";
 ```
 
 Note how that in Swedish (as in many other languages, locatives can be expressed differently depending on the place). Also in [Finnish](https://people.uta.fi/~km56049/finnish/inessive.html) (see example for Tampere).
+
+# Thoughts on feedback for grammaticality/idiomaticity:
+
+How about having a user be able to say "Thanks, mycroft" when mycroft generates something particularly idiomatic/useful. This could be used as kind of reinforcement feedback to adjust the weights of the grammar.
 
