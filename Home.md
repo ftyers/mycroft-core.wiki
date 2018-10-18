@@ -77,5 +77,5 @@ Note how that in Swedish (as in many other languages, locatives can be expressed
 
 # Thoughts on feedback for grammaticality/idiomaticity:
 
-How about having a user be able to say "Thanks, mycroft" when mycroft generates something particularly idiomatic/useful. This could be used as kind of reinforcement feedback to adjust the weights of the grammar.
+How about having a user be able to say "Thanks, mycroft" or "Great job, mycroft" when mycroft generates something particularly idiomatic/useful. This could be used as kind of reinforcement feedback to adjust the weights of the grammar.
 
