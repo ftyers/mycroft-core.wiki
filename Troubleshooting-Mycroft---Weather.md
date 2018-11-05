@@ -12,6 +12,6 @@ from mycroft.util.lang.parse_xx import *
 
 Copy en-us vocab from /opt/mycroft/skills/mycroft-weather.mycroftai/vocab/ into a new language directory. 
 
-Will file a big, because VM will not import multi_key_dict
+Will file a bug, because VM will not import multi_key_dict
 
 
