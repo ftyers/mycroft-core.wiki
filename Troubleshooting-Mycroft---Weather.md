@@ -14,4 +14,5 @@ Copy en-us vocab from /opt/mycroft/skills/mycroft-weather.mycroftai/vocab/ into 
 
 Will file a bug, because VM will not import multi_key_dict
 
-
+Turns out I hadn't forked my over version of the skills repo. YOU NEED TO DO THIS OR THINGS WILL BREAK. 
+TODO: add more later
